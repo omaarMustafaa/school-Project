@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Future School</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <header>
+        <div class="school-info">
+          <h1 id="schoolName"></h1>
+          <p>
+            تاريخ التقرير: <span id="reportDate"></span> | الإصدار:
+            <span id="systemVersion"></span>
+          </p>
+        </div>
+        <div class="top-badge">لوحة تحكم الطلاب</div>
+      </header>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>إجمالي الطلاب</h3>
+          <p id="totalStudentsCount">0</p>
+        </div>
+        <div class="stat-card gold">
+          <h3>الطالب المتفوق 🏆</h3>
+          <p id="topStudentName">-</p>
+        </div>
+      </div>
+
+      <main class="table-container">
+        <div class="controls-section">
+    <div class="card search-card">
+        <input type="text" id="searchInput" placeholder="🔍 ابحث عن طالب بالاسم..." class="custom-input">
+    </div>
+
+    <div class="card form-card">
+        <h3>➕ إضافة طالب جديد</h3>
+        <form id="addStudentForm" class="student-form">
+            <div class="input-group">
+                <input type="text" id="newName" placeholder="اسم الطالب" required>
+                <select id="newDept">
+                    <option value="Science">علمي (Science)</option>
+                    <option value="Literature">أدبي (Literature)</option>
+                </select>
+            </div>
+            <div class="scores-inputs">
+                <input type="number" id="s1" placeholder="مادة 1" required min="0" max="100">
+                <input type="number" id="s2" placeholder="مادة 2" required min="0" max="100">
+                <input type="number" id="s3" placeholder="مادة 3" required min="0" max="100">
+                <input type="number" id="s4" placeholder="مادة 4" required min="0" max="100">
+                <input type="number" id="s5" placeholder="مادة 5" required min="0" max="100">
+            </div>
+            <button type="submit" class="btn-add">حفظ البيانات في النظام</button>
+        </form>
+    </div>
+</div>
+        <table>
+          <thead>
+            <tr>
+              <th>القسم</th>
+              <th>اسم الطالب</th>
+              <th>المواد والدرجات</th>
+              <th>المجموع الكلي</th>
+            </tr>
+          </thead>
+          <tbody id="studentsTableBody"></tbody>
+        </table>
+      </main>
+    </div>
+
+    <script src="./js/studentsData.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
