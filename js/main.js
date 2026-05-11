@@ -6,8 +6,10 @@ console.log(`إصدار النظام: ${schoolData.systemInfo.version}`);
 console.log("=========================================\n");
 
 console.log("=== أسماء المواد المعتمدة ===");
-const subjectsList = ["Math", "Physics", "Chemistry", "Biology", "English"];
-console.log(subjectsList.join(" | "));
+const subjectsListScientific = ["Math", "Physics", "Chemistry", "Biology", "English"];
+const subjectsListLiterary =['Arabic','History','Geography','Philosophy','English']
+console.log(subjectsListScientific.join(" | ") +' => scientific course' );
+console.log(subjectsListLiterary.join(" | ") +' => literary course' );
 
 console.log("\n=== 2. تفاصيل الطلاب ودرجات كل مادة ===");
 
